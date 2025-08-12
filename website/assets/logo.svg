@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="لوگو">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="6" result="offsetblur"/>
+      <feFlood flood-color="#000" flood-opacity="0.25"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" rx="96" fill="#0B1020"/>
+  <g filter="url(#shadow)">
+    <path d="M128 304c0-83.947 68.053-152 152-152 39.765 0 76.002 15.348 103.2 40.48L352 224c-20.081-18.686-46.929-30.16-76-30.16-62.683 0-113.52 50.837-113.52 113.52S213.317 421.88 276 421.88c36.343 0 68.74-17.379 89.2-44.2L416 416c-29.118 36.351-74 60-124 60-91.742 0-166-74.258-166-166Z" fill="url(#g1)"/>
+    <circle cx="352" cy="160" r="40" fill="#2DD4BF"/>
+  </g>
+</svg>
