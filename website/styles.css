@@ -93,9 +93,11 @@ img { max-width: 100%; display: block; }
   position: relative; overflow: hidden; border-radius: 0 0 var(--radius) var(--radius);
 }
 .marquee-track {
-  display: flex; gap: 1rem; padding: 1rem; width: max-content; will-change: transform;
+  display: flex; flex-direction: row; gap: 0; padding: 0; width: max-content; will-change: transform;
   animation: scroll 30s linear infinite;
 }
+.marquee-track .card { flex: 0 0 auto; }
+.marquee-track .card + .card { border-inline-start: 0; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
