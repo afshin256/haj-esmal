@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>حاج اسمال | HAJ SMAL — آژانس تولید محتوا با هوش مصنوعی</title>
+    <meta name="description" content="آژانس تولید محتوا با استفاده از هوش مصنوعی: ساخت ویدیو، موزیک، لوگو، طراحی عکس، و تولید متن. سفارش آنلاین و نمونه‌کارهای داینامیک." />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">پرش به محتوا</a>
+
+    <header class="header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="خانه">
+          <img class="brand-logo" src="assets/logo.svg" alt="لوگوی حاج اسمال" />
+          <div class="brand-text">
+            <strong>حاج اسمال</strong>
+            <span>HAJ SMAL</span>
+          </div>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="باز/بستن منو">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="nav-menu" class="nav" aria-label="ناوبری اصلی">
+          <a href="#services">خدمات</a>
+          <a href="#portfolio">نمونه‌کارها</a>
+          <a href="#about">درباره</a>
+          <a class="btn btn-primary" href="#order">سفارش</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>آژانس تولید محتوا با استفاده از <span class="ai">هوش مصنوعی</span></h1>
+            <p>
+              از ایده تا اجرا: ویدیو، موزیک، لوگو، طراحی عکس و تولید متن؛ سریع، باکیفیت و سازگار با تمام دستگاه‌ها.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#order">ثبت سفارش</a>
+              <a class="btn btn-ghost" href="#portfolio">دیدن نمونه‌کار</a>
+            </div>
+            <ul class="badges">
+              <li>واکنش‌گرا</li>
+              <li>RTL</li>
+              <li>بهینه برای سئو</li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="orb"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2 class="section-title">خدمات ما</h2>
+          <p class="section-subtitle">سرویس‌های قابل ارائه توسط «حاج اسمال | HAJ SMAL»</p>
+          <div id="services-grid" class="services-grid"><!-- populated by JS --></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section alt">
+        <div class="container">
+          <h2 class="section-title">نمونه‌کارها</h2>
+          <p class="section-subtitle">برای هر دسته، بنر متحرک داینامیک؛ برای مشاهده نمونه اصلی کلیک کنید</p>
+          <div id="portfolio-list" class="portfolio-list"><!-- populated by JS --></div>
+        </div>
+      </section>
+
+      <section id="order" class="section">
+        <div class="container">
+          <h2 class="section-title">ثبت سفارش</h2>
+          <p class="section-subtitle">نام و نام خانوادگی، شماره تماس و توضیحات را وارد کنید</p>
+          <form id="order-form" class="form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="fullName">نام و نام خانوادگی</label>
+                <input id="fullName" name="fullName" type="text" placeholder="مثلاً: علی رضایی" required />
+                <small class="error"></small>
+              </div>
+              <div class="form-field">
+                <label for="phone">شماره تماس</label>
+                <input id="phone" name="phone" inputmode="tel" pattern="[\d۰-۹+\-\s()]{6,}" placeholder="مثلاً: 0912xxxxxxx" required />
+                <small class="error"></small>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="details">توضیحات</label>
+              <textarea id="details" name="details" rows="5" placeholder="درخواست خود را بنویسید..." required></textarea>
+              <small class="error"></small>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">ارسال سفارش</button>
+              <span id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <p class="hint">
+            توجه: برای ارسال خودکار ایمیل از سرویس FormSubmit استفاده می‌شود. در اولین ارسال، لازم است ایمیل مقصد تایید شود.
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="section alt">
+        <div class="container about-grid">
+          <div>
+            <h2 class="section-title">درباره ما</h2>
+            <p class="about-text">
+              «حاج اسمال | HAJ SMAL» یک آژانس چابک تولید محتواست که با تکیه بر قدرت هوش مصنوعی و خلاقیت انسانی،
+              ایده‌های شما را به محتوایی حرفه‌ای و اثرگذار تبدیل می‌کند. ما به کیفیت، سرعت و شفافیت تعهد داریم و
+              با فرآیندی روشن از کشف نیاز تا تحویل نهایی، کنار شما می‌مانیم. هدف ما ساختن محتوایی است که دیده شود،
+              شنیده شود و در خاطر بماند.
+            </p>
+            <ul class="checks">
+              <li>کیفیت حرفه‌ای با هزینه منطقی</li>
+              <li>تحویل سریع و قابل برنامه‌ریزی</li>
+              <li>فرآیند شفاف، همراه با گزارش پیشرفت</li>
+            </ul>
+          </div>
+          <div class="about-visual">
+            <div class="about-card">
+              <div class="about-badge">AI + Creative</div>
+              <div class="about-graph"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <strong>حاج اسمال</strong>
+          <span>HAJ SMAL</span>
+        </div>
+        <div class="footer-copy">© <span id="year"></span> تمام حقوق محفوظ است.</div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
